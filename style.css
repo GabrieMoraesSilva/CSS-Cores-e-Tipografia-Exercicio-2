@@ -1,0 +1,48 @@
+/* HSL: variações de azul com a mesma matiz (215) */
+:root {
+  --azul-escuro: hsl(215, 45%, 18%);
+  --azul-medio: hsl(215, 60%, 39%);
+  --azul-claro: hsl(215, 80%, 92%);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  color: var(--azul-escuro);
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-medio), var(--azul-claro));
+}
+.cartao {
+  background: rgba(255, 255, 255, 0.90); /* RGBA: branco com 90% de opacidade */
+  border-radius: 24px;
+  padding: 34px;
+  width: min(100%, 430px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, .20);
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  margin: auto;
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: var(--azul-medio);
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+h1 { text-align: center; font-size: clamp(1.9rem, 5vw, 2.5rem); margin: 20px 0 8px; }
+.profissao { text-align: center; color: var(--azul-medio); }
+hr { border: 0; border-top: 1px solid var(--azul-claro); margin: 24px 0; }
+/* Três alinhamentos diferentes */
+.esquerda { text-align: left; }
+.centro { text-align: center; }
+.direita { text-align: right; }
+.contatos p { line-height: 1.6; margin: 20px 0; }
+a { color: var(--azul-medio); overflow-wrap: anywhere; }
+.botao { display: block; text-align: center; text-decoration: none; padding: 14px; border-radius: 10px; background: var(--azul-medio); color: white; font-weight: bold; transition: background .2s; }
+.botao:hover, .botao:focus-visible { background: var(--azul-escuro); }
+small { display: block; text-align: center; margin-top: 18px; }
